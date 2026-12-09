@@ -205,8 +205,8 @@ importers:
         version: 3.0.1
     devDependencies:
       '@freckle/eslint-config':
-        specifier: ^1.3.7
-        version: 1.3.7(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3)
+        specifier: ^1.3.8
+        version: 1.3.8(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3)
       '@freckle/prettier-config':
         specifier: ^1.3.7
         version: 1.3.7(prettier@3.10.2)
@@ -407,10 +407,10 @@ packages:
     resolution: {integrity: sha512-IkO+/KEUvwbVpiURZg+P7zF74z5Jxe0UgJxVni+RtoHQ6IZieXaO02kmadomap/q+l6bc/jdPGGqTjhuZnuz1Q==}
     engines: {node: ^20.19.0 || ^22.13.0 || >=24}
 
-  '@freckle/eslint-config@1.3.7':
-    resolution: {integrity: sha512-UuEd7kf7RXrfIJ4g01W3B8ZdIaJ9C+FtBA2NWsaT6Aup/KSktLebZXmpjqG4AIRJ+PU4BM8YfJ4xBWd+g1o8IQ==}
+  '@freckle/eslint-config@1.3.8':
+    resolution: {integrity: sha512-NPLVGnXlwxWR3U5j/+knGGfOv0+liXuqHyQ0CTwOGcNNz7FU18sXPP9L9DPAPCsdN7mveddBYgtiMMHCKTJdQA==}
     peerDependencies:
-      eslint: '>= 10.15.0'
+      eslint: '>= 10.16.0'
 
   '@freckle/prettier-config@1.3.7':
     resolution: {integrity: sha512-76sTgdG/HzzmMbN/jRF5Bt5ozw4jFixSPTn1ECN9RdlEmXKHLXHLBeOFJFFVxv2FSCmP1h3/W1nsxJcWyZPT5A==}
@@ -1883,7 +1883,7 @@ snapshots:
       '@eslint/core': 1.2.1
       levn: 0.4.1
 
-  '@freckle/eslint-config@1.3.7(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3)':
+  '@freckle/eslint-config@1.3.8(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3)':
     dependencies:
       '@eslint/js': 10.0.1(eslint@10.16.0(jiti@2.7.0))
       eslint: 10.16.0(jiti@2.7.0)
