@@ -55,7 +55,7 @@ inputs:
   on-dirty-files:
     description: |
       What to do if we find changes to the cabal or lock file after a build.
-      Value can be `warn`, or `error`. Default is `warn`.
+      Value can be `ignore`, `warn`, or `error`. Default is `warn`.
     default: warn
   install-stack:
     description: |
