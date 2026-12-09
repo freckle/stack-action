@@ -1,10 +1,11 @@
 import * as core from '@actions/core'
 import * as exec from '@actions/exec'
 
-export type OnDirtyFiles = 'warn' | 'error'
+export type OnDirtyFiles = 'ignore' | 'warn' | 'error'
 
 export function parseOnDirtyFiles(input: string): OnDirtyFiles {
   switch (input) {
+    case 'ignore':
     case 'warn':
     case 'error':
       return input as OnDirtyFiles
@@ -24,6 +25,9 @@ export async function checkDirtyFiles(onDirtyFiles: OnDirtyFiles) {
   const message = `Build caused changes to ${paths.join(', ')}`
 
   switch (onDirtyFiles) {
+    case 'ignore':
+      core.debug(message)
+      break
     case 'warn':
       core.warning(message)
       break
