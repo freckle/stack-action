@@ -15,7 +15,7 @@ inputs:
   stack-arguments:
     description: |
       Additional arguments for all top-level `stack` command invocations.
-    default: ""
+    default: ''
   stack-query-arguments:
     description: |
       Additional arguments in `stack query` invocations.
@@ -28,7 +28,7 @@ inputs:
   stack-build-arguments:
     description: |
       Additional arguments for all `stack build` invocations.
-    default: "--fast --pedantic"
+    default: '--fast --pedantic'
   stack-build-arguments-dependencies:
     description: |
       Additional arguments passed after `stack-build-arguments` in `stack build`
@@ -74,5 +74,5 @@ inputs:
     description: |
       **Deprecated** use `env.STACK_YAML` or `stack-arguments` instead.
 runs:
-  using: "node24"
-  main: "dist/index.js"
+  using: 'node24'
+  main: 'dist/index.js'
