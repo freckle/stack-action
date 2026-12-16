@@ -208,8 +208,8 @@ importers:
         specifier: ^1.3.9
         version: 1.3.9(eslint@10.17.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3)
       '@freckle/prettier-config':
-        specifier: ^1.3.9
-        version: 1.3.9(prettier@3.10.3)
+        specifier: ^1.3.10
+        version: 1.3.10(prettier@3.10.3)
       '@freckle/tsconfig':
         specifier: ^1.3.9
         version: 1.3.9(typescript@6.0.3)
@@ -415,8 +415,8 @@ packages:
     peerDependencies:
       eslint: '>= 10.16.0'
 
-  '@freckle/prettier-config@1.3.9':
-    resolution: {integrity: sha512-qssPURg7KnmmJJm7KuS5b0Jpyl55aXFKKOYaoZM1rIYh/CPNzUR/g3xfN/iaLCKduRtMSte3ZDTl8u8lAoOu0g==}
+  '@freckle/prettier-config@1.3.10':
+    resolution: {integrity: sha512-3/vjq0LONROJvpHhbxWNzotFhNUH6OfNiII0fH1kaIu4EuiCw1Hm4SYV4MCIaYOs19n7cOu/qVC6l1iN+vmqoA==}
     peerDependencies:
       prettier: '>= 3.10.2'
 
@@ -2021,7 +2021,7 @@ snapshots:
       - supports-color
       - typescript
 
-  '@freckle/prettier-config@1.3.9(prettier@3.10.3)':
+  '@freckle/prettier-config@1.3.10(prettier@3.10.3)':
     dependencies:
       prettier: 3.10.3
 
