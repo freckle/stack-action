@@ -211,8 +211,8 @@ importers:
         specifier: ^1.3.13
         version: 1.3.13(prettier@3.10.3)
       '@freckle/tsconfig':
-        specifier: ^1.3.10
-        version: 1.3.10(typescript@6.0.3)
+        specifier: ^1.3.13
+        version: 1.3.13(typescript@6.0.3)
       '@types/node':
         specifier: ^26.6.12
         version: 26.6.12
@@ -420,8 +420,8 @@ packages:
     peerDependencies:
       prettier: '>= 3.10.3'
 
-  '@freckle/tsconfig@1.3.10':
-    resolution: {integrity: sha512-/IhUod9LoVXuJGa30YwbhQlhoQu7R0glXx/gEIoQY0PV86sjNlhfH8nU8s/lvr5UqjwMXcbalmQuWt+3xjRcNA==}
+  '@freckle/tsconfig@1.3.13':
+    resolution: {integrity: sha512-OTmX4FWUYMPzjQVDcENj/6rIyr1HmZ3yc6UqunugwcAX5/EBHpJ+sxMB4RP8LpBmwriR+9ezQ4zYAiZihwW0OA==}
     peerDependencies:
       typescript: '>= 6.0.3'
 
@@ -2044,7 +2044,7 @@ snapshots:
     dependencies:
       prettier: 3.10.3
 
-  '@freckle/tsconfig@1.3.10(typescript@6.0.3)':
+  '@freckle/tsconfig@1.3.13(typescript@6.0.3)':
     dependencies:
       typescript: 6.0.3
 
